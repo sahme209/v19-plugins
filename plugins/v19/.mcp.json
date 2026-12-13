@@ -1,0 +1,1 @@
+{"mcpServers":{"v19":{"type":"http","url":"https://visionxixlabs.com/api/v1/mcp","headers":{"Authorization":"Bearer ${V19_API_KEY}"}}}}
